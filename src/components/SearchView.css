@@ -1,0 +1,182 @@
+/* ==========================================================================
+   SearchView Styles — Browse Genres & Live Filtered Results
+   ========================================================================== */
+
+.search-view {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.genre-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+  gap: 18px;
+}
+
+.genre-card {
+  position: relative;
+  height: 180px;
+  border-radius: 10px;
+  padding: 18px;
+  overflow: hidden;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.genre-card:hover {
+  transform: scale(1.02);
+  filter: brightness(1.08);
+}
+
+.genre-card-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  position: relative;
+  z-index: 2;
+}
+
+.genre-card-img {
+  position: absolute;
+  right: -14px;
+  bottom: -10px;
+  width: 104px;
+  height: 104px;
+  object-fit: cover;
+  border-radius: 6px;
+  transform: rotate(24deg);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+}
+
+/* Top Result + Songs Split */
+.search-top-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 380px) 1fr;
+  gap: 24px;
+}
+
+.top-result-card {
+  position: relative;
+  background-color: var(--bg-elevated);
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  text-align: left;
+}
+
+.top-result-card:hover {
+  background-color: var(--bg-elevated-hover);
+}
+
+.top-result-card:hover .card-play-btn {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.top-result-img {
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.5);
+}
+
+.top-result-img.circle {
+  border-radius: 50%;
+}
+
+.top-result-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+}
+
+.top-result-sub {
+  font-size: 0.88rem;
+  color: var(--text-subdued);
+}
+
+.top-result-badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background-color: rgba(0, 0, 0, 0.48);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.search-songs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.search-song-row {
+  display: grid;
+  grid-template-columns: 1fr 78px;
+  gap: 12px;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.14s ease;
+}
+
+.search-song-row:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.search-song-row:hover .track-heart-btn {
+  opacity: 1;
+}
+
+.search-empty {
+  padding: 64px 20px;
+  text-align: center;
+  color: var(--text-subdued);
+}
+
+.search-empty h2 {
+  color: var(--text-primary);
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 960px) {
+  .search-top-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .genre-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .genre-card {
+    height: 124px;
+    padding: 14px;
+  }
+
+  .genre-card-title {
+    font-size: 1.05rem;
+  }
+
+  .genre-card-img {
+    width: 72px;
+    height: 72px;
+  }
+}

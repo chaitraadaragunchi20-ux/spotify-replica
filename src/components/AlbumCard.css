@@ -1,0 +1,15 @@
+/* AlbumCard-specific refinements */
+.album-card .media-card-img {
+  object-position: center center;
+}
+
+.album-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.82rem;
+  color: var(--text-subdued);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

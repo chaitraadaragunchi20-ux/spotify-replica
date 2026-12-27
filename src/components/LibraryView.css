@@ -1,0 +1,79 @@
+/* ==========================================================================
+   LibraryView Styles
+   ========================================================================== */
+
+.library-view {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.library-view-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.create-pl-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  background-color: var(--spotify-green);
+  color: #000000;
+  font-size: 0.86rem;
+  font-weight: 700;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.create-pl-cta:hover {
+  background-color: var(--spotify-green-bright);
+  transform: scale(1.04);
+}
+
+.liked-banner-card {
+  position: relative;
+  grid-column: span 2;
+  border-radius: 10px;
+  padding: 24px;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 8px;
+  background: linear-gradient(135deg, #450af5 0%, #6b4ce6 55%, #8e8ee5 100%);
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.liked-banner-card:hover {
+  filter: brightness(1.06);
+}
+
+.liked-banner-card:hover .card-play-btn {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.liked-banner-title {
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+}
+
+.liked-banner-sub {
+  font-size: 0.92rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+@media (max-width: 600px) {
+  .liked-banner-card {
+    grid-column: span 2;
+    min-height: 150px;
+  }
+}

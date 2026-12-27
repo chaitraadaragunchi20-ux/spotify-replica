@@ -1,0 +1,4 @@
+/* PlaylistCard-specific refinements */
+.playlist-card .media-card-img {
+  object-position: center center;
+}

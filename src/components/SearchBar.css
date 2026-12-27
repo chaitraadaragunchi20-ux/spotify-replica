@@ -1,0 +1,74 @@
+/* ==========================================================================
+   SearchBar Styles
+   ========================================================================== */
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 380px;
+  height: 40px;
+  padding: 0 14px;
+  margin-left: 6px;
+  border-radius: 999px;
+  background-color: #242424;
+  border: 1px solid transparent;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.search-bar:hover {
+  background-color: #2a2a2a;
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.search-bar:focus-within {
+  background-color: #2a2a2a;
+  border-color: var(--text-primary);
+}
+
+.search-bar-icon {
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.search-bar:focus-within .search-bar-icon {
+  color: var(--text-primary);
+}
+
+.search-bar-input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 0.88rem;
+  font-weight: 500;
+  outline: none;
+}
+
+.search-bar-input::placeholder {
+  color: var(--text-subdued);
+}
+
+.search-bar-clear {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  padding: 2px;
+  border-radius: 50%;
+  transition: color 0.15s ease;
+}
+
+.search-bar-clear:hover {
+  color: var(--text-primary);
+}
+
+@media (max-width: 768px) {
+  .search-bar {
+    margin-left: 0;
+    max-width: none;
+    height: 38px;
+  }
+}
